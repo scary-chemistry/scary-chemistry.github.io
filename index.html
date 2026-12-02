@@ -805,10 +805,10 @@ def generate_problem(mode):
             const userDisplay = `${userR1} + ${userR2} → ${userP1} + ${userP2}`;
 
             // Build correct answer
-            const correctR1 = `${correctCoeffR1}${r1catSymbol}${correctCoeffR1}${r1anSymbol}${correctR1AnSub}`;
-            const correctR2 = `${correctCoeffR2}${r2catSymbol}${correctCoeffR2}${r2anSymbol}${correctR2AnSub}`;
-            const correctP1 = `${correctCoeffP1}${p1catSymbol}${correctCoeffP1}${p1anSymbol}${correctP1AnSub}`;
-            const correctP2 = `${correctCoeffP2}${p2catSymbol}${correctCoeffP2}${p2anSymbol}${correctP2AnSub}`;
+            const correctR1 = `${correctCoeffR1}${r1catSymbol}${correctR1CatSub}${r1anSymbol}${correctR1AnSub}`;
+            const correctR2 = `${correctCoeffR2}${r2catSymbol}${correctR2CatSub}${r2anSymbol}${correctR2AnSub}`;
+            const correctP1 = `${correctCoeffP1}${p1catSymbol}${correctP1CatSub}${p1anSymbol}${correctP1AnSub}`;
+            const correctP2 = `${correctCoeffP2}${p2catSymbol}${correctP2CatSub}${p2anSymbol}${correctP2AnSub}`;
             const correctDisplay = `${correctR1} + ${correctR2} → ${correctP1} + ${correctP2}`;
 
             const isCorrect = 
