@@ -622,7 +622,7 @@ def generate_problem(mode):
             const r2catName = r2cat[0];
             const r2anName = r2an[0];
 
-            document.getElementById('problem-text').textContent = `${r1catName.charAt(0).toUpperCase() + r1catName.slice(1)} ${r1anName} and ${r2catName.charAt(0).toUpperCase() + r2catName.slice(1)} ${r2anName} undergo a double replacement reaction`;
+            document.getElementById('problem-text').textContent = `${r1catName} ${r1anName} and ${r2catName} ${r2anName} undergo a double replacement reaction`;
 
             const equationHtml = `
                 <div class="double-equation">
