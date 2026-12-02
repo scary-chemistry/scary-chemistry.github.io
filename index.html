@@ -812,15 +812,15 @@ def generate_problem(mode):
             const correctDisplay = `${correctR1} + ${correctR2} → ${correctP1} + ${correctP2}`;
 
             const isCorrect = 
-                userCoeffR1 === correctCoeffR1 && userR1Cat === r1catSymbol && userR1CatSub === correctCoeffR1 &&
+                userCoeffR1 === correctCoeffR1 && userR1Cat === r1catSymbol && userR1CatSub === correctR1CatSub &&
                 userR1An === r1anSymbol && userR1AnSub === correctR1AnSub &&
-                userCoeffR2 === correctCoeffR2 && userR2Cat === r2catSymbol && userR2CatSub === correctCoeffR2 &&
+                userCoeffR2 === correctCoeffR2 && userR2Cat === r2catSymbol && userR2CatSub === correctR2CatSub &&
                 userR2An === r2anSymbol && userR2AnSub === correctR2AnSub &&
-                userCoeffP1 === correctCoeffP1 && userP1Cat === p1catSymbol && userP1CatSub === correctCoeffP1 &&
+                userCoeffP1 === correctCoeffP1 && userP1Cat === p1catSymbol && userP1CatSub === correctP1CatSub &&
                 userP1An === p1anSymbol && userP1AnSub === correctP1AnSub &&
-                userCoeffP2 === correctCoeffP2 && userP2Cat === p2catSymbol && userP2CatSub === correctCoeffP2 &&
+                userCoeffP2 === correctCoeffP2 && userP2Cat === p2catSymbol && userP2CatSub === correctP2CatSub &&
                 userP2An === p2anSymbol && userP2AnSub === correctP2AnSub;
-
+            
             displayFeedback(isCorrect, userDisplay, correctDisplay, 'double');
         }
 
